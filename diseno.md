@@ -1,6 +1,6 @@
 # Diseño de Linkero
 
-El diseño de Linkero hace fuerte hincapie en x aspectos:
+El diseño de Linkero hace fuerte hincapie en 5 aspectos:
 
 - Propósito general
 - Modular
