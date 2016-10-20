@@ -29,7 +29,7 @@ El uso de token securiza el acceso ocultando el `username` y el `password` del u
 
 `get ('http://localhost:5000/api/token', auth=("ruter106", "ruter106")).json()`
 
-Usando nuestra credenciales de acceso obtenedremos la siguiente respuesta en formato json indicándonos el token y la duración del mismo en segundos:
+Usando nuestras credenciales de acceso obtendremos la siguiente respuesta en formato json indicándonos el token y la duración del mismo en segundos:
 
 ```
 {
@@ -53,14 +53,14 @@ No obstante si vamos a realizar varias peticiones o se trata de un servicio cone
 
  `get ('http://localhost:5000/todos', auth=("eyJpYXQiOjE0NzE0MzY1NTMsImFsZyI6IkhTMjU2IiwiZXhwIjoxNDcxNDM3MTUzfQ.eyJpZCI6MX0.bu7YvRxsqCRv_1ly9KEd5kJq3BdgmJ5XsCJo0bw2e9I", "")).json()`
 
-Al ser el token un elemento que caduca, superado tiempo de duración del mismo, el robo de un token supone un menor riesgo al no conseguirse las credenciales de acceso que originan el token. Al mimos timepo también supone una ventana de acceso limitada al tiempo de vida del token, con lo que la vulneración del servicio por obtención de un token, se restringe a periodos de tiempo que coinciden con la vida del token.
+Al ser el token un elemento que caduca, superado tiempo de duración del mismo, el robo de un token supone un menor riesgo al no conseguirse las credenciales de acceso que originan el token. Al mimo tiempo también supone una ventana de acceso limitada al tiempo de vida del token, con lo que la vulneración del servicio por obtención de un token, se restringe a periodos de tiempo que coinciden con la vida del token.
 
 
 ## Códigos de respuesta
 
 Al tratarse de una API securizada se usan los códigos de respuesta estandarizados que pueden ser consultados en la sección de [Diseño](diseno) de la Wiki.
 
-Para obtener el codigo de respuesta usando la librería request basta con no parsear la respuesta a un json:
+Para obtener el código de respuesta usando la librería request basta con no parsear la respuesta a un json:
 
 `get ('http://localhost:5000/todos', auth=("ruter106", "ruter106"))`
 
