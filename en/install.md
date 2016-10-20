@@ -51,7 +51,9 @@ Install these dependencies:
 * `pip install passlib`
 * `pip install itsdangerous`
 
-- **Note:** If you have both versions installed, just add number version when execute python and pip.
+<br>
+
+**Note:** If you have both versions installed, just add number version when execute python and pip.
 
 <br>
 ## Download the repository
