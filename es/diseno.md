@@ -1,7 +1,7 @@
 
 # Diseño de Linkero
 
-El diseño de Linkero hace fuerte hincapie en 5 aspectos:
+El diseño de Linkero hace fuerte hincapié en 5 aspectos:
 
 - Propósito general
 - Modular
@@ -10,7 +10,7 @@ El diseño de Linkero hace fuerte hincapie en 5 aspectos:
 - Sencilla
 
 <br>
-Linkero hace uso de las siguientes librerias:
+Linkero hace uso de las siguientes librerías:
 
 - [**Flask**](https://github.com/pallets/flask)    
     - [flask_restful](https://github.com/flask-restful/flask-restful)
@@ -32,18 +32,18 @@ La configuración de Linkero se carga desde el fichero `config.json` en el direc
 
 La inexistencia de ese fichero o la incorrecta parametrización dentro del mismo, provocará el cierre prematuro de Linkero.
 
-Los parametros contenidos en el fichero son:
+Los parámetros contenidos en el fichero son:
 
 - `debug`: Booleano que indica si Linkero se lanzará en modo Release (false) o Debug (true)
 - `tokenLife`: Tiempo en segundos para la vida del Token
-- `adminSecret`: Hash del password del admin apra la creación de ususarios nuevos
+- `adminSecret`: Hash del password del admin para la creación de usuarios nuevos
 - `app`: Configuraciones específicas de la APP de Linkero
     - `secretKey`: Frase secreta
 	- `databaseUri`: Uri de la base de datos SQLite
-    - `commitOnTeardown`: Booleano que indica si lo cambios se  harán persistente al temrinar la aplicación
+    - `commitOnTeardown`: Booleano que indica si lo cambios se  harán persistente al temrminar la aplicación
 - `host`: Configuración del Hosting del servicio
 	- `ip`: Dirección IP dónde el servicio escuchará
-	- `port`: Puerto específico donde el servicio escuchá
+	- `port`: Puerto específico donde el servicio escuchará
 
 
 Dentro del directorio `config` existe un fichero `config-schema.json` que puede servir a modo de ejemplo.
@@ -98,7 +98,7 @@ Si precisamos de un parser de sintaxis para la estructura de datos podemos usar:
     parser.add_argument('task')
 ```
 
-De esta forma se define el argumento `task` en el `parser` y si necesitamos añadir un elemento a la estrcutura de datos, podremos hacerlo parseando la petición con el `parser`:
+De esta forma se define el argumento `task` en el `parser` y si necesitamos añadir un elemento a la estructura de datos, podremos hacerlo parseando la petición con el `parser`:
 
 ```
     class Todo(linkero.Resource):
@@ -161,5 +161,5 @@ Para todos los métodos puede devolverse el **código 401** que implica un acces
 
 Las razones más habituales son:
 
-- No se han proorcionado credenciales de autenticación correctas
+- No se han proporcionado credenciales de autenticación correctas
 - El token de acceso no es válido por haber caducado el token
