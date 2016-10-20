@@ -51,7 +51,9 @@ Instalar dependencias:
 * `pip install passlib`
 * `pip install itsdangerous`
 
-- **Nota:** Si tienes las 2 versiones instaladas, usa el numero de version adecuado al ejecutar los comandos de python y pip.
+<br>
+
+**Nota:** Si tienes las 2 versiones instaladas, usa el numero de version adecuado al ejecutar los comandos de python y pip.
 
 <br>
 ## Descargar
