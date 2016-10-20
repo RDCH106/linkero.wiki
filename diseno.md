@@ -1,3 +1,4 @@
+
 # Diseño de Linkero
 
 El diseño de Linkero hace fuerte hincapie en 5 aspectos:
@@ -35,11 +36,11 @@ Los parametros contenidos en el fichero son:
 
 - `debug`: Booleano que indica si Linkero se lanzará en modo Release (false) o Debug (true)
 - `tokenLife`: Tiempo en segundos para la vida del Token
-- `adminSecret": Hash del password del admin apra la creación de ususarios nuevos
+- `adminSecret`: Hash del password del admin apra la creación de ususarios nuevos
 - `app`: Configuraciones específicas de la APP de Linkero
     - `secretKey`: Frase secreta
 	- `databaseUri`: Uri de la base de datos SQLite
-    - `commitOnTeardown`  Booleano que indica si lo cambios se  harán persistente al temrinar la aplicación 
+    - `commitOnTeardown`: Booleano que indica si lo cambios se  harán persistente al temrinar la aplicación
 - `host`: Configuración del Hosting del servicio
 	- `ip`: Dirección IP dónde el servicio escuchará
 	- `port`: Puerto específico donde el servicio escuchá
@@ -52,43 +53,43 @@ Dentro del directorio `config` existe un fichero `config-schema.json` que puede 
 
 Linkero incluye un API de ejemplo llamada `testAPI.py` para que  sirva de modelo.
 
-La pertes imprescindibles de toda API para Linkero son:
+La partes imprescindibles de toda API para Linkero son:
 
 1. Incluir linkero
 
     `import linkero`
- 
+
 2. Cargar las estructuras de datos necesarias
-    
+
     ```
     TODOS = {
         'todo1': {'task': 'build an API'},
         'todo2': {'task': '?????'},
-        'todo3': {'task': 'profit!'},
+        'todo3': {'task': 'profit!'}
     }
     ```
-   
+
 3. Crear las clases con los métodos que serán invocados en las llamadas.
 
     ```
     class Todo(linkero.Resource):
-        
+
         @linkero.auth.login_required
         def get(self, todo_id):
             if todo_id not in TODOS:
                 linkero.abort(404, message="Todo {} doesn't exist".format(todo_id))
             return TODOS[todo_id]
     ```
-    
+
     La línea `@linkero.auth.login_required` obliga a autenticarnos al hacer la petición del recursos. **No olvides incluirlo en todos los recursos que quieras securizar.**
-    
+
 4. Configurar la ruta de acceso del recurso en la Api
 
     ```
     def loadTestAPI():    
         linkero.api.add_resource(Todo, '/todos/<todo_id>')
     ```
-    
+
 <br>
 Si precisamos de un parser de sintaxis para la estructura de datos podemos usar:
 
@@ -101,13 +102,13 @@ De esta forma se define el argumento `task` en el `parser` y si necesitamos aña
 
 ```
     class Todo(linkero.Resource):
-        
+
         @linkero.auth.login_required
         def get(self, todo_id):
             if todo_id not in TODOS:
                 linkero.abort(404, message="Todo {} doesn't exist".format(todo_id))
             return TODOS[todo_id]
-        
+
         @linkero.auth.login_required
         def put(self, todo_id):
             args = parser.parse_args()
@@ -115,9 +116,9 @@ De esta forma se define el argumento `task` en el `parser` y si necesitamos aña
             TODOS[todo_id] = task
             return task, 201
 ```
-    
+
    **No olvides incluir `@linkero.auth.login_required` si quieres securizar el recurso.**
-   
+
 
 ## Poner en marcha una API con Linkero
 

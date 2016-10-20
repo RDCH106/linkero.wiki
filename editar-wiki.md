@@ -35,9 +35,15 @@ Existe una versión Online:
 
 - [Pandoc Online](http://pandoc.org/try/)
 
+
 Puedes descargar también he instalarlo para PC:
 
 - [Descargar Pandoc (Windows-Linux-Mac)](https://github.com/jgm/pandoc/releases/latest)
+
+También puedes usar CMake con pandoc:
+
+- [CMake pandocology](https://github.com/vgonisanz/cmake-pandocology)
+- [Ejemplo con submódulo](https://github.com/vgonisanz/cmake-pandocology-sample)
 
 Tienes varios ejemplos de como usar pandoc en:
 

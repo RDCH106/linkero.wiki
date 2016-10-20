@@ -33,7 +33,7 @@ Instalar dependencias:
 
 
 #### *Python 3*
-------------------- 
+-------------------
 
 Instalar Python 3:
 
@@ -51,9 +51,10 @@ Instalar dependencias:
 * `pip install passlib`
 * `pip install itsdangerous`
 
+- **Nota:** Si tienes las 2 versiones instaladas, usa el numero de version adecuado al ejecutar los comandos de python y pip.
 
 <br>
-## Descargar 
+## Descargar
 
 Para descargar el proyecto con git basta con ejecutar el siguiente comando:
 
@@ -63,7 +64,7 @@ Para descargar el proyecto con git basta con ejecutar el siguiente comando:
 <br>
 ## Crear script de arranque
 
-Estando en el direcotorio que contiene la carpeta `linkero`, abrimos desde la consola de comandos un nuevo archivo con:
+Estando en el directorio que contiene la carpeta `linkero`, abrimos desde la consola de comandos un nuevo archivo con:
 
 `nano start_linkero.sh`
 
@@ -100,6 +101,6 @@ Con esto ya tendríamos la posibilidad de ejecutar Baldur haciendo:
 
 Incluir la siguiente línea en el fichero `etc/rc.local` que invoca al script `start_linkero.sh`:
 
-`/path/start_linkero.sh &`
+`/$(path_to_script)/start_linkero.sh &`
 
 Donde `path` es la ruta en la que está el script de arranque, el cual debiera estar en la misma carpeta donde está la carpeta de `linkero`.
