@@ -45,7 +45,7 @@ También puedes usar CMake con pandoc:
 - [CMake pandocology](https://github.com/vgonisanz/cmake-pandocology)
 - [Ejemplo con submódulo](https://github.com/vgonisanz/cmake-pandocology-sample)
 
-Tienes varios ejemplos de como usar pandoc en:
+Tienes varios ejemplos de cómo usar Pandoc en:
 
 - [Ejemplos](http://pandoc.org/demos.html)
 
