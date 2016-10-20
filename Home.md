@@ -8,17 +8,17 @@ API Restful para peticiones externas
 
 ### Sections
 
-- [Install](en/install)
-- [Design](en/design)
-- [Usage](en/usage)
-- [Edit wiki](en/edit-wiki)
+- [Install](install)
+- [Design](design)
+- [Usage](usage)
+- [Edit wiki](edit-wiki)
 
 ## Español ![es_flag](https://github.com/RDCH106/flags/blob/master/flags/flags/flat/32/Spain.png)
 
 ### Secciones
 
-- [Instalación](es/instalacion)
-- [Diseño](es/diseno)
-- [Ejemplos de Uso](es/uso)
-- [Editar wiki](es/editar-wiki)
+- [Instalación](instalacion)
+- [Diseño](diseno)
+- [Ejemplos de Uso](uso)
+- [Editar wiki](editar-wiki)
 
