@@ -22,9 +22,6 @@ Linkero hace uso de las siguientes librerías:
     - [SimplePythonTools](https://github.com/RDCH106/SimplePythonTools)
 
 <br>
-<!-- El esquema conceptual de dependencias refleja como únicas dependencias para crear una aplicación, el uso de `Linkero` y el uso de todas las `APIs` desarrolladas para Linkero que se quieran incluir.
-
-![Linkero_general-scheme_800x600.png](media/Linkero_general-scheme_800x600.png "") -->
 
 ## Fichero de Configuración
 
